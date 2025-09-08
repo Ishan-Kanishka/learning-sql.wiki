@@ -1,4 +1,4 @@
-**## This can be only applied to a column that set as a key**
+**This can be only applied to a column that set as a key**
 
 ```
 CREATE TABLE transactions (
