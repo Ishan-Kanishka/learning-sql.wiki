@@ -2,7 +2,7 @@
 
 ```
 CREATE TABLE transactions (
-   transaction_id INT,
+   transaction_id INT, PRIMARY KEY AUTO_INCREMENT = 1000,
    amount DECIMAL(5,2)
 );
 ```
